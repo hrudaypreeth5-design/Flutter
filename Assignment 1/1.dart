@@ -1,9 +1,5 @@
 void main() {
-  String name = 'Rahul';
-  int age = 21;
-  double cgpa = 8.5;
-
-  print('Name: $name');
-  print('Age: $age');
-  print('CGPA: $cgpa');
+  List<int> numbers = [12, 45, 7, 89, 23, 67];
+  var uniqueSorted = numbers.toSet().toList()..sort();
+  print("Second Largest: ${uniqueSorted[uniqueSorted.length - 2]}");
 }
